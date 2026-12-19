@@ -23,16 +23,16 @@
     "lint": "eslint --fix ."
   },
   "dependencies": {
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "nestjs-pino": "4.6.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
-    "eslint": "10.15.0",
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
     "eslint-config-tchoupinax": "2.6.1",
     "eslint-plugin-perfectionist": "5.14.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "typescript": "6.0.3"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.29.0"
 }
